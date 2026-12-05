@@ -31,11 +31,32 @@
                         Changelog for the Cybat Intelligence Engine. Each release covers engine logic improvements, platform features, and infrastructure changes.
                     </p>
 
+                    <!-- v2.3.0 -->
+                    <div class="space-y-5">
+                        <div class="flex items-center gap-4 border-b border-lavender-pale pb-3">
+                            <h2 class="text-base font-heading font-bold text-ink">Version 2.3.0</h2>
+                            <span class="bg-mint/20 text-mint text-[10px] px-2 py-1 rounded font-bold">LATEST</span>
+                            <span class="text-xs text-ink ml-auto">December 2026</span>
+                        </div>
+
+                        <div class="space-y-5 text-sm text-ink">
+
+                            <div>
+                                <p class="text-mint text-xs mb-2">Native Dual-Stack IPv6 Support</p>
+                                <ul class="list-disc pl-6 space-y-2 text-ink">
+                                    <li><strong class="text-ink">Full IPv6 Telemetry & Threat Ingestion:</strong> Ingestion pipelines and threat correlation engines now natively support IPv6 addresses alongside IPv4 across all official SDKs (Python, Node.js, PHP, Java) and the Cloudflare Edge Collector Worker.</li>
+                                    <li><strong class="text-ink">Automated Dual-Stack Firewall Mitigation:</strong> Automated sub-5s edge enforcement now provisions native IPv6 /64 and /128 rule definitions in Google Cloud Armor security policies and Cloudflare WAF IP Access Rules.</li>
+                                    <li><strong class="text-ink">Dashboard IPv6 Whitelisting:</strong> Organization allowlists and 1-click unblock controls in the Intelligence Dashboard now seamlessly handle both standard IPv4 and expanded IPv6 CIDR notations.</li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+
                     <!-- v2.2.0 -->
                     <div class="space-y-5">
                         <div class="flex items-center gap-4 border-b border-lavender-pale pb-3">
                             <h2 class="text-base font-heading font-bold text-ink">Version 2.2.0</h2>
-                            <span class="bg-mint/20 text-mint text-[10px] px-2 py-1 rounded">LATEST</span>
                             <span class="text-xs text-ink ml-auto">October 2026</span>
                         </div>
 
